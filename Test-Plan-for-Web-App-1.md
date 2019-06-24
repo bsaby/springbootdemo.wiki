@@ -1,7 +1,7 @@
 ## Prerequisites:
 ### End Game
 * Prepare a web app maven project by command: <br>
-`mvn archetype:generate -DgroupId=com.ms.webapp -DartifactId={project-name} -DarchetypeArtifactId=maven-archetype-webapp`
+`mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-webapp -DarchetypeVersion=1.4`
 * Add the following to pom.xml to get the latest azure-webapp-maven plugin
 ```
 <pluginRepositories>
@@ -15,7 +15,7 @@
 ### Regression Test 
 * Install the newest code into local Maven repo - the newest code is in develop branch
 * Prepare a web app maven project by command: <br>
-`mvn archetype:generate -DgroupId=com.ms.webapp -DartifactId={project-name} -DarchetypeArtifactId=maven-archetype-webapp`
+`mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-webapp -DarchetypeVersion=1.4`
 * Add the following to pom.xml and change id to the latest staging bit id
 ```
  <pluginRepositories>
