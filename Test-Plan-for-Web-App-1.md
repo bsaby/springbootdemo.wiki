@@ -4,8 +4,9 @@
 Generate by `mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-webapp -DarchetypeVersion=1.4`
 * JAR package project:<br>
   * https://github.com/bsaby/springbootdemo
+  * https://github.com/bsaby/gs-spring-boot/tree/hanxiao/demo
 ### End Game
-* Add the following to pom.xml and change the id to get the latest azure-webapp-maven plugin
+* Add the following to pom.xml and change the `id` to get the latest azure-webapp-maven plugin
 ```
 <pluginRepositories>
     <pluginRepository>
@@ -16,21 +17,15 @@ Generate by `mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetyp
 </pluginRepositories>
 ```
 ### Regression Test 
-* Install the newest code into local Maven repo - the newest code is in develop branch
-* Add the following to pom.xml and change id to the latest staging bit id
-```
- <pluginRepositories>
-     <pluginRepository>
-         <id>{id}</id>
-         <name>{id}</name>
-         <url>https://oss.sonatype.org/content/repositories/{id}/</url>
-     </pluginRepository>
- </pluginRepositories>
-```
+* Clone the repo to local and switch to the `develop` branch
+* Run `mvn clean install` to install the SNAPSHOT version into your local machine
+
+
 ## Auth with Azure
-* Can auth with Azure CLI logged with Service Principal
 * Can auth with Azure CLI logged interactively
-> Note: [How to create-a-service-principal](https://docs.microsoft.com/en-us/cli/azure/create-an-azure-service-principal-azure-cli?view=azure-cli-latest#create-a-service-principal)
+* Can auth with Azure CLI logged with Service Principal
+* Can auth with the Maven settings.xml file
+> Note: [Authentication methods with Azure](https://github.com/microsoft/azure-maven-plugins/blob/master/docs/common-configuration.md#authentication-with-azure)
 
 ## azure-webapp:config
 ### Can generate v2 configuration
@@ -54,7 +49,8 @@ Generate by `mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetyp
   * name
   * configurationSource
 * Can show a warning if config v1 configuration
-* Can show warning if there are errors in the configuration
+* Can show warning(s) if there are errors in the configuration
 * Verify default value will be the old value of the same attribute
-* Verify it should not update node which is not modified (Some attribute values ${property}, the attribute should not be modified if the value is not changed)
+* Verify it should not update node which is not modified<br>
+(Some attribute values ${property}, the attribute should not be modified if the value is not changed)
 * Can deploy after updating configuration
