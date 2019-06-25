@@ -1,8 +1,8 @@
 ## Prerequisites:
 ### Project:
-* WAR package: <br>
+* WAR package project: <br>
 Generate by `mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-webapp -DarchetypeVersion=1.4`
-* JAR package:<br>
+* JAR package project:<br>
   * https://github.com/bsaby/springbootdemo
 ### End Game
 * Add the following to pom.xml and change the id to get the latest azure-webapp-maven plugin
@@ -42,10 +42,13 @@ Generate by `mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetyp
   * os
   * javaVersion
   * webContainer
-  * runtimeStack
+  * image
+  * serverId
+  * registryUrl
 * Can update DeploymentSlot setting
   * name
   * ConfigurationSource
+* Can show a warning if update v1 configuration
 * Verify default value will be the old value of the same attribute
-* verify it should not update node which is not modified (Some attribute values ${property}, the attribute should not be modified if the value is not changed)
+* Verify it should not update node which is not modified (Some attribute values ${property}, the attribute should not be modified if the value is not changed)
 * Can deploy after updating configuration
