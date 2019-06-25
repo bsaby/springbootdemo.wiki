@@ -48,7 +48,8 @@ Generate by `mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetyp
 * Can update DeploymentSlot setting
   * name
   * ConfigurationSource
-* Can show a warning if update v1 configuration
+* Can show a warning if config v1 configuration
+* Can show a warning if there are errors in the configuration
 * Verify default value will be the old value of the same attribute
 * Verify it should not update node which is not modified (Some attribute values ${property}, the attribute should not be modified if the value is not changed)
 * Can deploy after updating configuration
