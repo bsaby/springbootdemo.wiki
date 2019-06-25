@@ -1,17 +1,17 @@
 ## azure-webapp:deploy
 > Note: For v2 sample usages can be found [here](https://github.com/Microsoft/azure-maven-plugins/blob/master/docs/web-app-samples.md).
 ### For V2 Web App:
+* Can create both java8 and java11 Web App if it does not exist
 * Can deploy to Web App on Windows
 * Can deploy to Web App on Linux
 * Can deploy to Web App for Containers with public DockerHub container image
 * Can deploy to Web App for Containers with private DockerHub container image
 * Can deploy to Web App for Containers with private container registry
-* Can create both java8 and java11 Web App if it does not exist
-* After java11 web app creation, Verify the stack belongs to java11 in Azure Portal
 * Can get a warning message if users mix-deploy the war artifact with other kinds of artifacts 
 * Just do the deploy if specify an existing web app and skip the `runtime` configuration
 * Can deploy Web App to existing App Service Plan
 * Can update app service plan for existing app service
+* After java11 web app creation, Verify the stack belongs to java11 in Azure Portal
 * Can update Web App application settings
 * Can access web app URL
 ### For V2 deployment slot: 
