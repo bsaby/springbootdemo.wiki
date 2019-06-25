@@ -20,12 +20,12 @@ Generate by `mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetyp
 * Clone the repo to local and switch to the `develop` branch
 * Run `mvn clean install` to install the SNAPSHOT version into your local machine
 
-
 ## Auth with Azure
 * Can auth with Azure CLI logged interactively
 * Can auth with Azure CLI logged with Service Principal
 * Can auth with the Maven settings.xml file
-> Note: [Authentication methods with Azure](https://github.com/microsoft/azure-maven-plugins/blob/master/docs/common-configuration.md#authentication-with-azure)
+> Note: 
+All authentication methods can be found [here](https://github.com/microsoft/azure-maven-plugins/blob/master/docs/common-configuration.md#authentication-with-azure).
 
 ## azure-webapp:config
 ### Can generate v2 configuration
