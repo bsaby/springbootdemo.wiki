@@ -85,7 +85,9 @@ All authentication methods can be found [here](https://github.com/microsoft/azur
 * Can update Web App application settings
 * Can access deployment slot URL
 
-> Note: For detailed v1 configuration can be found [here](https://github.com/microsoft/azure-maven-plugins/blob/master/azure-webapp-maven-plugin/v1-schema.md).
+> Note:<br>
+> * For v1 detailed configuration can be found [here](https://github.com/microsoft/azure-maven-plugins/blob/master/azure-webapp-maven-plugin/v1-schema.md)<br>
+> * For v1 sample usages can be found [here](https://github.com/microsoft/azure-maven-plugins/blob/master/docs/web-app-samples-v1.md)
 ### For V1 Web App:
 * Can create both java8 and java11 Web App if it does not exist
 * Can deploy to Web App on Windows
@@ -101,6 +103,7 @@ All authentication methods can be found [here](https://github.com/microsoft/azur
     * Can specify the war file location
   * use `jar` deployment if the `<packaging>` is set to jar 
   * Otherwise, the plugin will skip the deployment
+* After java11 web app creation, Verify the stack belongs to java11 in Azure Portal
 * Can deploy Web App to existing App Service Plan
 * Can update app service plan for existing app service
 * Can update Web App application settings
