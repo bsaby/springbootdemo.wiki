@@ -4,7 +4,6 @@
 Generate by `mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-webapp -DarchetypeVersion=1.4`
 * JAR package:<br>
   * https://github.com/bsaby/springbootdemo
-  * https://github.com/bsaby/todo-app-java-on-azure/tree/master
 ### End Game
 * Add the following to pom.xml and change the id to get the latest azure-webapp-maven plugin
 ```
