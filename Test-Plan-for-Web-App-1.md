@@ -35,7 +35,7 @@ Generate by `mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetyp
 ### Can update v2 configuration 
 * Can update Application setting
   * appName
-  * resourcegroup
+  * resourceGroup
   * region
   * pricingTier
 * Can update Runtime setting
@@ -47,9 +47,9 @@ Generate by `mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetyp
   * registryUrl
 * Can update DeploymentSlot setting
   * name
-  * ConfigurationSource
+  * configurationSource
 * Can show a warning if config v1 configuration
-* Can show a warning if there are errors in the configuration
+* Can show warning if there are errors in the configuration
 * Verify default value will be the old value of the same attribute
 * Verify it should not update node which is not modified (Some attribute values ${property}, the attribute should not be modified if the value is not changed)
 * Can deploy after updating configuration
