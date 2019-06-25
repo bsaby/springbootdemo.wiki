@@ -27,6 +27,11 @@ Generate by `mvn archetype:generate -DarchetypeGroupId=org.apache.maven.archetyp
      </pluginRepository>
  </pluginRepositories>
 ```
+## Auth with Azure
+* Can auth with Azure CLI logged with Service Principal
+* Can auth with Azure CLI logged interactively
+> Note: [How to create-a-service-principal](https://docs.microsoft.com/en-us/cli/azure/create-an-azure-service-principal-azure-cli?view=azure-cli-latest#create-a-service-principal)
+
 ## azure-webapp:config
 ### Can generate v2 configuration
 * Can generate configuration by
