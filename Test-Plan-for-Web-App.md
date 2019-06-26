@@ -68,6 +68,7 @@ All authentication methods can be found [here](https://github.com/microsoft/azur
 * Can deploy Web App to existing App Service Plan
 * Can update app service plan for existing app service
 * After java11 web app creation, Verify the stack belongs to java11 in Azure Portal
+* Can custom JAVA_OPTS to append into web.config in Windows Java SE deployment
 * Can update Web App application settings
 * Can access web app URL
 ### For V2 deployment slot: 
@@ -103,9 +104,10 @@ All authentication methods can be found [here](https://github.com/microsoft/azur
     * Can specify the war file location
   * use `jar` deployment if the `<packaging>` is set to jar 
   * Otherwise, the plugin will skip the deployment
-* After java11 web app creation, Verify the stack belongs to java11 in Azure Portal
 * Can deploy Web App to existing App Service Plan
 * Can update app service plan for existing app service
+* After java11 web app creation, Verify the stack belongs to java11 in Azure Portal
+* Can custom JAVA_OPTS to append into web.config in Windows Java SE deployment
 * Can update Web App application settings
 * Can access web app URL
 
